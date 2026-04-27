@@ -53,6 +53,10 @@ Your wallet becomes capable of paying fiat destinations anywhere a Pave service 
 
 Users configure services themselves, or you ship a curated list. The wallet detects supported destination types automatically from each service's discovery response.
 
+Instead of creating custom integrations with each service, all parties speak the same language and can easily plug-and-play.
+
+![Pave integration diagram](pave-diagram.png)
+
 ---
 
 ## Protocol spec
